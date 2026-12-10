@@ -28357,7 +28357,7 @@ strong {
   flex-flow: row;
   justify-content: center;
   align-items: center;
-  height: 64vh;
+  min-height: 64vh;
   display: flex;
   position: relative;
   top: 0;
@@ -35966,7 +35966,7 @@ strong {
   }
 
   .overview-dark {
-    height: 50vh;
+    min-height: 50vh;
     position: relative;
   }
 
@@ -42737,7 +42737,7 @@ strong {
   }
 
   .overview-dark {
-    height: 50vh;
+    min-height: 50vh;
   }
 
   .padding-global-56-copy {
